@@ -52,6 +52,14 @@ An implementation for a game generating engine that allows the user to make prot
 
 ##Description of the proposed solution
 <A NAME="Description"></A>
+The problem domain we initially modeled with these five entities:
+Board (mean between specific rules, the serializer and user movement), Cell (represents a cell in the game), Region (representing a region or set of cells), Rulebook (represents a haw rules), Game (represents the controller the game itself)
+These classes are represented with values ​​of an .xml file
+Each of these classes has its own object-deserializer and way of deserializer.
+We have implemented two types of specific rules which are those that tend to recur: the sum of the elements of a region (class RulesTotalSumEquals) must be different to a certain value and the rule of non-repeated values ​​(RulesNoRepeatValues), which consists in in that a particular region can not have repeated values, if any of these rules is not met ViolationOfRule that returns a list of cell that violate some rule is released.
+In the model we try to implement classes almost always against an interface to apply the criterion of segregation of interfaces.
+We try to make the code as extensible and abstract as possible, but in certain implementations, as part of the view, we do it very difficult so use inheritance
+We also use the patterns well defined as the factory (class RuleBookFactory) that make us a set of rules for the game and implementations of Cell and VisitorOfCell interfaces that meet the visitor pattern for which a particular rule visit a cell board specified and takes its value.
 
 ##Class diagram
 <A NAME="ClassDiagram"></A>
