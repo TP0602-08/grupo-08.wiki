@@ -80,3 +80,8 @@ Instead of using class inherited try to take the same behavior in this type of g
 
 ##Conclusions
 <A NAME="Conclusions"></A>
+Initially we try to raise the model with patterns as Decorator for vision and Strategy for logic, but by increasing the level of detail we opted to use patterns to make the engine more abstract and extensible possible games.
+So it was decided to use Visitor and Factory.
+To serialize objects encountered complications when to extend it to other formats like JSON, so we decided to use only XML.
+We believe that by modularizing the serialization of objects in several specific classes helps us meet the criterion of segregation of interfaces and single responsability.
+The implementation of the model was very laborious since things felt fast realization always take longer than expected.
