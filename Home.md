@@ -20,7 +20,8 @@ October   20th   Second Delivery
 November  10th   Third Delivery
 
 == Wiki table markup summary ==
-{|cellpadding="5" cellspacing="0" border="1"
+
+{| cellpadding="5" cellspacing="0" border="1"
 |
  <code>{|</code>
 |'''table start'''
