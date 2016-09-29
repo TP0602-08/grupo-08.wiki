@@ -76,6 +76,7 @@ Instead of using class inherited try to take the same behavior in this type of g
 
 ##UML diagram
 <A NAME="UMLDiagram"></A>
+<a href="https://drive.google.com/open?id=0B9BD8Als8P6NcDZaZmdfdlpZVjQ">The UML diagram is here</a>
 
 ##Conclusions
 <A NAME="Conclusions"></A>
