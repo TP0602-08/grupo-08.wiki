@@ -14,10 +14,39 @@ Rogica,Nicolás 94107
 ##Ayudante: 
 Montaldo,Diego
 
-{|Orange|Apple|-
- |Bread|Pie|-
- |Butter|Ice cream 
- |}
+Delivery schedule
+September 29th   First delivery
+October   20th   Second Delivery
+November  10th   Third Delivery
+
+== Wiki table markup summary ==
+{|cellpadding="5" cellspacing="0" border="1"
+|
+ <code>{|</code>
+|'''table start'''
+|-
+|
+ <code>|+</code>
+|table '''caption,''' ''optional;'' only between '''table start''' and first '''table row'''
+|-
+|
+ <code>|-</code>
+|'''table row,''' ''optional on first row'' -- wiki engine assumes the first row
+|-
+|
+ <code>!</code> 
+|'''table header''' cell, ''optional.'' Consecutive '''table header''' cells may be added on same line separated by double marks (<code>!!</code>) or start on new lines, each with its own single mark (<code>!</code>).
+|- 
+|
+ <code>|</code>
+|'''table data''' cell, ''required!'' Consecutive '''table data''' cells may be added on same line separated by double marks (<code><nowiki>||</nowiki></code>) or start on new lines, each with its own single mark (<code><nowiki>|</nowiki></code>).
+|-
+|
+ <code>|}</code>
+|'''table end''' 
+|}
+
+Statement
 An implementation for a game generating engine that allows the user to make prototypes of games similar to those on the [Nikoli Magazine] (https://en.wikipedia.org/wiki/Nikoli). This game take place on a grid, where the player analyzes the information given to him and, through mathematical and logical concepts, deduces the solution, therefore completing the squares of the grid with simple shapes (lines, numbers, and colour shades).
 
 ###**Tools to use:**
