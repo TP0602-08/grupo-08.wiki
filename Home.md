@@ -25,10 +25,10 @@ November  10th   Third Delivery
 Table of contents 
 <UL type = square>
 <LI><A HREF="#statement"> Statement </A>
-<LI>Description of the proposed solution
-<LI>Class diagram
-<LI>UML diagram
-<LI>Conclusions
+<LI><A HREF="#Description"> Description of the proposed solution </A>
+<LI><A HREF="#ClassDiagram"> Class diagram </A>
+<LI><A HREF="#UMLDiagram"> UML diagram </A>
+<LI><A HREF="#Conclusions"> Conclusions </A>
 </UL>
 
 #Statement
@@ -50,3 +50,14 @@ An implementation for a game generating engine that allows the user to make prot
 ![Sudoku](http://i.imgur.com/Gn82XIJ.png) ![Sudoku Solution](http://i.imgur.com/YDZGFgB.png)
 ![Kakuro](http://i.imgur.com/hC0J03L.png) ![Kakuro Solution](http://i.imgur.com/ZgSzjiO.png)
 
+##Description of the proposed solution
+<A NAME="Description"></A>
+
+##Class diagram
+<A NAME="ClassDiagram"></A>
+
+##UML diagram
+<A NAME="UMLDiagram"></A>
+
+##Conclusions
+<A NAME="Conclusions"></A>
