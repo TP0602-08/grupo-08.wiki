@@ -19,33 +19,17 @@ September 29th   First delivery
 October   20th   Second Delivery
 November  10th   Third Delivery
 
-== Wiki table markup summary ==
-
-{| cellpadding="5" cellspacing="0" border="1"
-|
- <code>{|</code>
-|'''table start'''
-|-
-|
- <code>|+</code>
-|table '''caption,''' ''optional;'' only between '''table start''' and first '''table row'''
-|-
-|
- <code>|-</code>
-|'''table row,''' ''optional on first row'' -- wiki engine assumes the first row
-|-
-|
- <code>!</code> 
-|'''table header''' cell, ''optional.'' Consecutive '''table header''' cells may be added on same line separated by double marks (<code>!!</code>) or start on new lines, each with its own single mark (<code>!</code>).
-|- 
-|
- <code>|</code>
-|'''table data''' cell, ''required!'' Consecutive '''table data''' cells may be added on same line separated by double marks (<code><nowiki>||</nowiki></code>) or start on new lines, each with its own single mark (<code><nowiki>|</nowiki></code>).
-|-
-|
- <code>|}</code>
-|'''table end''' 
-|}
+$(function () {
+  var toc = $("<ul>").css("margin-bottom", "20px !important");
+  $("div.main div.wikistyle h2").each(function() {
+    var id = $(this).text().replace(/\s+/g, "_").replace(/[^0-9a-zA-Z_.-]/g, "")
+    $(this).attr("id", id)
+    toc.append(
+      $("<li>").append($("<b>").append($("<a>").attr("href", "#" + id).text($(this).text())))
+    )
+  });
+  $("div.wikistyle").prepend(toc).prepend($("<h2>").text("Table of Contents"));
+})
 
 Statement
 An implementation for a game generating engine that allows the user to make prototypes of games similar to those on the [Nikoli Magazine] (https://en.wikipedia.org/wiki/Nikoli). This game take place on a grid, where the player analyzes the information given to him and, through mathematical and logical concepts, deduces the solution, therefore completing the squares of the grid with simple shapes (lines, numbers, and colour shades).
