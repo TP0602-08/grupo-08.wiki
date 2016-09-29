@@ -24,10 +24,11 @@ November  10th   Third Delivery
 
 Table of contents 
 <UL type = square>
-<LI>Venezuela
-<LI>Colombia
-<LI>Ecuador
-<LI>Perú
+<LI>Statement
+<LI>Description of the proposed solution
+<LI>Class diagram
+<LI>UML diagram
+<LI>Conclusions
 </UL>
 
 #Statement
