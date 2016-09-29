@@ -55,7 +55,8 @@ An implementation for a game generating engine that allows the user to make prot
 
 ##Class diagram
 <A NAME="ClassDiagram"></A>
-https://www.draw.io/?state={%22ids%22:[%220B8uwHDL9-1TdQzRyMkRhVnFMejg%22],%22action%22:%22open%22,%22userId%22:%22101780053038015220762%22}#G0B8uwHDL9-1TdQzRyMkRhVnFMejg
+<a href="https://www.draw.io/?state={%22ids%22:[%220B8uwHDL9-1TdQzRyMkRhVnFMejg%22],%22action%22:%22open%22,%22userId%22:%22101780053038015220762%22}#G0B8uwHDL9-1TdQzRyMkRhVnFMejg">The class diagram is here</a>
+
 ##UML diagram
 <A NAME="UMLDiagram"></A>
 
