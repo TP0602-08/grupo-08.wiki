@@ -66,6 +66,10 @@ We try to make the code as extensible and abstract as possible, but in certain i
 
 We also use the patterns well defined as the factory (class RuleBookFactory) that make us a set of rules for the game and implementations of Cell and VisitorOfCell interfaces that meet the visitor pattern for which a particular rule visit a cell board specified and takes its value.
 
+The strategy of the solution is to try to make the code as extensible and abstract possible to adapt easily to new changes.
+
+Instead of using class inherited try to take the same behavior in this type of game, and deploy them to try to make a universal gaming engine.
+
 ##Class diagram
 <A NAME="ClassDiagram"></A>
 <a href="https://www.draw.io/?state={%22ids%22:[%220B8uwHDL9-1TdQzRyMkRhVnFMejg%22],%22action%22:%22open%22,%22userId%22:%22101780053038015220762%22}#G0B8uwHDL9-1TdQzRyMkRhVnFMejg">The class diagram is here</a>
