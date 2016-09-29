@@ -14,7 +14,7 @@ Rogica,Nicolás 94107
 ##Ayudante: 
 Montaldo,Diego
 
-{||Orange|Apple|-
+{|Orange|Apple|-
  |Bread|Pie|-
  |Butter|Ice cream 
  |}
