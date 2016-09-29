@@ -13,6 +13,16 @@ Riarte,Marcos  84714
 Rogica,Nicolás 94107
 ##Ayudante: 
 Montaldo,Diego
+{|
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
 An implementation for a game generating engine that allows the user to make prototypes of games similar to those on the [Nikoli Magazine] (https://en.wikipedia.org/wiki/Nikoli). This game take place on a grid, where the player analyzes the information given to him and, through mathematical and logical concepts, deduces the solution, therefore completing the squares of the grid with simple shapes (lines, numbers, and colour shades).
 
 ###**Tools to use:**
