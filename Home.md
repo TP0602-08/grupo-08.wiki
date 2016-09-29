@@ -5,12 +5,12 @@
 
 ### grupo-08
 ##Integrantes:
-##############Fatur,Iván     84491
-##############Gaido,Matías   96592 
-##############Gonzales,Juan  92169
-##############Liberi,Bruno   90899
-##############Riarte,Marcos  84714
-##############Rogica,Nicolás 94107
+              Fatur,Iván     84491
+              Gaido,Matías   96592 
+              Gonzales,Juan  92169
+              Liberi,Bruno   90899
+              Riarte,Marcos  84714
+              Rogica,Nicolás 94107
 
 An implementation for a game generating engine that allows the user to make prototypes of games similar to those on the [Nikoli Magazine] (https://en.wikipedia.org/wiki/Nikoli). This game take place on a grid, where the player analyzes the information given to him and, through mathematical and logical concepts, deduces the solution, therefore completing the squares of the grid with simple shapes (lines, numbers, and colour shades).
 
