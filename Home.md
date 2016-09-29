@@ -22,7 +22,7 @@ October   20th   Second Delivery
 
 November  10th   Third Delivery
 
-Table of contents 
+##Table of contents 
 <UL type = square>
 <LI><A HREF="#statement"> Statement </A>
 <LI><A HREF="#Description"> Description of the proposed solution </A>
