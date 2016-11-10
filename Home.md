@@ -60,4 +60,4 @@ The class Rulebook models the behaviour of the rules of the games, it's instance
 The Rulebook acts as a service providing, strategizing chain of responsibilities, where the service to provides is the detection of a RuleViolation, and as the proposed player Move is processed by the concrete Rule instances, each applies it's own strategy to try and find a violation of rule.  
 The behaviour of the Rules inspecting the cell contents to find violations of rules is modeled after the visitor pattern, to account for the need of implementing double dispatch to access the contens of different types of cells (which hold different types of data).
 
-<a href="https://www.draw.io/?state=%7B%22ids%22:%5B%220B5L_UPvy4SXBbEZPWDZfVDU1ZUk%22%5D,%22action%22:%22open%22,%22userId%22:%22113754652621261886447%22%7D#G0B5L_UPvy4SXBbEZPWDZfVDU1ZUk">The class diagram for the view/controller is here</a> 
+<a href="http://imgur.com/a/sAXKu">The class diagram for the view/controller is here</a> 
