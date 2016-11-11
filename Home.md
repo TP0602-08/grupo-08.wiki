@@ -4,8 +4,6 @@
 ### grupo-08
 ##Integrantes:
 Fatur,Iván     84491  
-Gaido,Matías   96592  
-Gonzales,Juan  92169  
 Liberi,Bruno   90899  
 Riarte,Marcos  84714  
 Rogica,Nicolás 94107  
@@ -24,6 +22,7 @@ November  10th   Third Delivery
 <LI><A HREF="#Description"> Description of the proposed solution </A>
 <LI><A HREF="#ClassDiagram"> Class diagram </A>
 <LI><A HREF="#UMLDiagram"> UML diagram </A>
+<LI><A HREF="#SecuendceDiagram"> Class diagram </A>
 <LI><A HREF="#Conclusions"> Conclusions </A>
 </UL>
 
@@ -61,3 +60,4 @@ The Rulebook acts as a service providing, strategizing chain of responsibilities
 The behaviour of the Rules inspecting the cell contents to find violations of rules is modeled after the visitor pattern, to account for the need of implementing double dispatch to access the contens of different types of cells (which hold different types of data).
 
 <a href="http://imgur.com/a/sAXKu">The class diagram for the view/controller is here</a> 
+#Conclusions
