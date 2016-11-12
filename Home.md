@@ -61,4 +61,4 @@ The Rulebook acts as a service providing, strategizing chain of responsibilities
 The behaviour of the Rules inspecting the cell contents to find violations of rules is modeled after the visitor pattern, to account for the need of implementing double dispatch to access the contens of different types of cells (which hold different types of data).
 
 <a href="http://imgur.com/a/sAXKu">The class diagram for the view/controller is here</a> 
-#Conclusions
+#Conclusions![](https://drive.google.com/file/d/0B9BD8Als8P6NWkIyUTZ4UTM5Y2M/view?usp=sharing)
