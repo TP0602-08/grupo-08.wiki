@@ -41,11 +41,24 @@ An implementation for a game-generating engine that allows the user to make prot
 - [x] Findbugs
 - [x] PMD
 - [x] Github
+We are implements four games : Sudoku,Kakuro,NoriNori,InshinoHena and GogikenNaname.
+Here are some examples of how each one is played:
+Sudoku example
+![SudokuInitialBoardExamples](https://en.wikipedia.org/wiki/File:Sudoku-by-L2G-20050714.svg)
+Initial board
+![SudokuResolvedExamples]https://en.wikipedia.org/wiki/File:Sudoku-by-L2G-20050714_solution.svg
+Resolved Sudoku
 
+Initial Boards in our games:
+-Sudoku
 ![SudokuInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/intialsudoku.png)
+-Kakuro
 ![KakuroInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/kakuroInitialBoard.png)
+-InshiNoHeya
 ![InshiNoHeya initialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/Inshinoheya.png)
-![KakuroInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/norinoriInitialBoard.png)
+-Norinori
+![NorinoriInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/norinoriInitialBoard.png)
+
 ##Description of the proposed solution
 <A NAME="Description"></A>
 The main classes of the model are "Game" which represents an instance of a "Board" with the associated "Rulebook". The "Board" is made up of "Cells" which cointain a specific type of value, according to the kind of game that is being played. The "Rulebook" consists of a series of "Rules" which determine whether a players "Move" leaves the "Board" in a valid state or not. "Rules" are applied on "Regions" which consist of groups of "Cells", and when a "Move" is determined to be not valid, an instance of a "ViolationOfRule" is generated, in order to notify the player.
