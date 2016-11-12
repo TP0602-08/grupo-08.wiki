@@ -45,18 +45,20 @@ We are implements four games : Sudoku,Kakuro,NoriNori,InshinoHena and GogikenNan
 Here are some examples of how each one is played:
 Sudoku example
 ![SudokuInitialBoardExamples](https://en.wikipedia.org/wiki/File:Sudoku-by-L2G-20050714.svg)
+
 Initial board
-![SudokuResolvedExamples]https://en.wikipedia.org/wiki/File:Sudoku-by-L2G-20050714_solution.svg
+
+![SudokuResolvedExamples](https://en.wikipedia.org/wiki/File:Sudoku-by-L2G-20050714_solution.svg)
 Resolved Sudoku
 
 Initial Boards in our games:
--Sudoku
+Sudoku
 ![SudokuInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/intialsudoku.png)
--Kakuro
+Kakuro
 ![KakuroInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/kakuroInitialBoard.png)
--InshiNoHeya
+InshiNoHeya
 ![InshiNoHeya initialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/Inshinoheya.png)
--Norinori
+Norinori
 ![NorinoriInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/norinoriInitialBoard.png)
 
 ##Description of the proposed solution
