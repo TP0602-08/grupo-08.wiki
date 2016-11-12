@@ -41,7 +41,7 @@ An implementation for a game-generating engine that allows the user to make prot
 - [x] PMD
 - [x] Github
 
-[[development/grupo-08/src/Images/intialsudoku.png ]]
+[[grupo-08/src/Images/intialsudoku.png ]]
 
 ##Description of the proposed solution
 <A NAME="Description"></A>
