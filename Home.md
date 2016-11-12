@@ -43,12 +43,13 @@ An implementation for a game-generating engine that allows the user to make prot
 - [x] Github
 We are implements four games : Sudoku,Kakuro,NoriNori,InshinoHena and GogikenNaname.
 Here are some examples of how each one is played:
+
 Sudoku example
-![SudokuInitialBoardExamples](https://en.wikipedia.org/wiki/File:Sudoku-by-L2G-20050714.svg)
+![SudokuInitialBoardExamples](https://en.wikipedia.org/wiki/Sudoku#/media/File:Sudoku-by-L2G-20050714_solution.svg)
 
 Initial board
 
-![SudokuResolvedExamples](https://en.wikipedia.org/wiki/File:Sudoku-by-L2G-20050714_solution.svg)
+![SudokuResolvedExamples](https://en.wikipedia.org/wiki/Sudoku#/media/File:Sudoku-by-L2G-20050714_solution.svg)
 Resolved Sudoku
 
 Initial Boards in our games:
