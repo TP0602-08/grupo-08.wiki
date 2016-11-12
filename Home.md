@@ -23,6 +23,7 @@ November  10th   Third Delivery
 <LI><A HREF="#ClassDiagram"> Class diagram </A>
 <LI><A HREF="#UMLDiagram"> UML diagram </A>
 <LI><A HREF="#SecuendceDiagram"> Class diagram </A>
+<LI><A HREF="#Metrics"> Class diagram </A>
 <LI><A HREF="#Conclusions"> Conclusions </A>
 </UL>
 
@@ -41,7 +42,10 @@ An implementation for a game-generating engine that allows the user to make prot
 - [x] PMD
 - [x] Github
 
-![](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/intialsudoku.png)https://github.com/TP0602-08/grupo-08/blob/development/src/Images/intialsudoku.png
+![SudokuInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/intialsudoku.png)
+![KakuroInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/kakuroInitialBoard.png)
+![InshiNoHeya initialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/Inshinoheya.png)
+![KakuroInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/norinoriInitialBoard.png)
 ##Description of the proposed solution
 <A NAME="Description"></A>
 The main classes of the model are "Game" which represents an instance of a "Board" with the associated "Rulebook". The "Board" is made up of "Cells" which cointain a specific type of value, according to the kind of game that is being played. The "Rulebook" consists of a series of "Rules" which determine whether a players "Move" leaves the "Board" in a valid state or not. "Rules" are applied on "Regions" which consist of groups of "Cells", and when a "Move" is determined to be not valid, an instance of a "ViolationOfRule" is generated, in order to notify the player.
