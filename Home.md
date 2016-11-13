@@ -41,6 +41,7 @@ An implementation for a game-generating engine that allows the user to make prot
 - [x] Findbugs
 - [x] PMD
 - [x] Github
+- [x] Metrics Reloaded
 
 We are implements four games : Sudoku,Kakuro,NoriNori,InshinoHena and GogikenNaname.
 Here are some examples of how each one is played:
