@@ -22,8 +22,8 @@ November  10th   Third Delivery
 <LI><A HREF="#Description"> Description of the proposed solution </A>
 <LI><A HREF="#ClassDiagram"> Class diagram </A>
 <LI><A HREF="#UMLDiagram"> UML diagram </A>
-<LI><A HREF="#SecuendceDiagram"> Class diagram </A>
-<LI><A HREF="#Metrics"> Class diagram </A>
+<LI><A HREF="#SecuendceDiagram"> Secuence diagram </A>
+<LI><A HREF="#Metrics"> Metrics </A>
 <LI><A HREF="#Conclusions"> Conclusions </A>
 </UL>
 
@@ -48,9 +48,11 @@ Here are some examples of how each one is played:
 Sudoku example
 
 ![SudokuInitialBoardExamples](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/SudokuExample.gif)
+
 Initial board
 
 ![SudokuResolvedExamples](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/SudokuExampleResolve.gif)
+
 Resolved Sudoku
 
 ##Rules:
@@ -59,9 +61,12 @@ Kakuro Example
 
 ![KakuroInitialBoardExamples](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/kakuroExample1.png)
 
-![KakuroInitialBoardResolved](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/kakuro%20resolved.png)
 
 Initial board
+
+![KakuroInitialBoardResolved](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/kakuro%20resolved.png)
+
+Kakuro solved
 
 InshiNoHeya Example
 
@@ -79,6 +84,11 @@ GogikenNaname Example
 
 ![GogikenNaname](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/gogikenNanameExamples.png)
 
+
+##Rules:
+
+The objective is to draw diagonal lines in each cell of the grid, such that the number in each circle equals the number of lines extending from that circle. Additionally, it is forbidden for the diagonal lines to form an enclosed loop.
+
 Initial Boards in our games:
 Sudoku
 ![SudokuInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/intialsudoku.png)
@@ -94,7 +104,7 @@ Norinori
 
 ##Description of the proposed solution
 <A NAME="Description"></A>
-The main classes of the model are "Game" which represents an instance of a "Board" with the associated "Rulebook". The "Board" is made up of "Cells" which cointain a specific type of value, according to the kind of game that is being played. The "Rulebook" consists of a series of "Rules" which determine whether a players "Move" leaves the "Board" in a valid state or not. "Rules" are applied on "Regions" which consist of groups of "Cells", and when a "Move" is determined to be not valid, an instance of a "ViolationOfRule" is generated, in order to notify the player.
+The main classes of the model are "Game" which represents an instance of a "Board" with the associated "Rulebook". The "Board" is made up of "Cells" which contain a specific type of value, according to the kind of game that is being played. The "Rulebook" consists of a series of "Rules" which determine whether a players "Move" leaves the "Board" in a valid state or not. "Rules" are applied on "Regions" which consist of groups of "Cells", and when a "Move" is determined to be not valid, an instance of a "ViolationOfRule" is generated, in order to notify the player.
 
 A "Game" can be completely deserialized from an XML file, through the use of the implemented corresponding deserializer methods, which are laid out in independent classes for each entity. Several examples of the XML layout are provided which make it really easy for the user to create new variants of the provided games.
 
@@ -107,7 +117,31 @@ The Game class acts as a container for the two main parts of the application mod
 The Board class models the most common board used for these games, which consists of a rectangular grid of cells. We add the concept of regions to bind the rules to a certain group of cells on which they apply, and to simplify the structure of the XML file used to load the game which would otherwise need to state the cells on which each rule applies for each rule. With regions, the user simply defines a region by stating the cells that compose it, and the references the region by its given name. 
 The class Rulebook models the behaviour of the rules of the games, it's instances being created through a factory method, currently implemented as a RulebookCatalog, which is loaded up with all available rules at the game loading stage, and produces concrete parameterized instances of the apropriate rules as the XML file is parsed.  
 The Rulebook acts as a service providing, strategizing chain of responsibilities, where the service to provides is the detection of a RuleViolation, and as the proposed player Move is processed by the concrete Rule instances, each applies it's own strategy to try and find a violation of rule.  
-The behaviour of the Rules inspecting the cell contents to find violations of rules is modeled after the visitor pattern, to account for the need of implementing double dispatch to access the contens of different types of cells (which hold different types of data).
+The behaviour of the Rules inspecting the cell contents to find violations of rules is modeled after the visitor pattern, to account for the need of implementing double dispatch to access the cotens of different types of cells (which hold different types of data).
+
+#Metrics
+<A NAME="Metrics"></A>
+
+Here we show some of the metrics we use in the project using the metrics reloaded for IntelliJ plugin.
+Initially we see line code metrics
+
+###LineCodeMetrics
+Pakage metrics
+
+![PakageMetrics](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/LineCodeMetrics1.png)
+
+
+Module metrics 
+
+![ModuleMetrics](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/LineCodeMetrics2.png)
+
+File type metrics
+
+![FileTypeMetrics](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/LineCodeMetris3.png)
+
+Project metrics 
+
+![FileTypeMetrics](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/LineCodeMetris4.png)
 
 <a href="http://imgur.com/a/sAXKu">The class diagram for the view/controller is here</a> 
 #Conclusions![](https://drive.google.com/open?id=0B9BD8Als8P6NWkIyUTZ4UTM5Y2M)
