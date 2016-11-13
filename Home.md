@@ -81,6 +81,9 @@ NoriNori Example
 
 ##Rules:
 
+Place blocks in twos in consecutive black squares.
+Each area surrounded by bold lines must contain two black squares.
+
 GogikenNaname Example
 
 ![GogikenNaname](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/gogikenNanameExamples.png)
