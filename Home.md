@@ -41,6 +41,7 @@ An implementation for a game-generating engine that allows the user to make prot
 - [x] Findbugs
 - [x] PMD
 - [x] Github
+
 We are implements four games : Sudoku,Kakuro,NoriNori,InshinoHena and GogikenNaname.
 Here are some examples of how each one is played:
 
@@ -55,18 +56,24 @@ Resolved Sudoku
 
 Kakuro Example
 ![KakuroInitialBoardExamples]()
+
 Initial board
 
 InshiNoHeya Example
+
 ![InshiNoHeyaExampleResolved](https://github.com/TP0602-08/grupo-08/blob/development/src/Image/InshiNoHeyaExample.png)
+
 ##Rules:
 
 NoriNori Example
+
 ![NoriNoriExample](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/NoriNOri.png)
 
 ##Rules:
 
 GogikenNaname Example
+
+![GogikenNaname](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/gogikenNanameExamples.png)
 
 Initial Boards in our games:
 Sudoku
