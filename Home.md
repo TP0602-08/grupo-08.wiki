@@ -71,7 +71,7 @@ Kakuro solved
 
 InshiNoHeya Example
 
-![InshiNoHeyaExampleResolved](https://github.com/TP0602-08/grupo-08/blob/development/src/Image/InshiNoHeyaExample.png)
+![InshiNoHeyaExampleResolved](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/InshiNoHeyaExample.png)
 
 ##Rules:
 
