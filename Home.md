@@ -46,6 +46,7 @@ We are implements four games : Sudoku,Kakuro,NoriNori,InshinoHena and GogikenNan
 Here are some examples of how each one is played:
 
 Sudoku example
+
 ![SudokuInitialBoardExamples](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/SudokuExample.gif)
 Initial board
 
@@ -55,7 +56,10 @@ Resolved Sudoku
 ##Rules:
 
 Kakuro Example
-![KakuroInitialBoardExamples]()
+
+![KakuroInitialBoardExamples](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/kakuroExample1.png)
+
+![KakuroInitialBoardResolved](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/kakuro%20resolved.png)
 
 Initial board
 
