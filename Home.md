@@ -118,6 +118,7 @@ The Board class models the most common board used for these games, which consist
 The class Rulebook models the behaviour of the rules of the games, it's instances being created through a factory method, currently implemented as a RulebookCatalog, which is loaded up with all available rules at the game loading stage, and produces concrete parameterized instances of the apropriate rules as the XML file is parsed.  
 The Rulebook acts as a service providing, strategizing chain of responsibilities, where the service to provides is the detection of a RuleViolation, and as the proposed player Move is processed by the concrete Rule instances, each applies it's own strategy to try and find a violation of rule.  
 The behaviour of the Rules inspecting the cell contents to find violations of rules is modeled after the visitor pattern, to account for the need of implementing double dispatch to access the cotens of different types of cells (which hold different types of data).
+<a href="http://imgur.com/a/sAXKu">The class diagram for the view/controller is here</a> 
 
 #Metrics
 <A NAME="Metrics"></A>
@@ -143,5 +144,5 @@ Project metrics
 
 ![FileTypeMetrics](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/LineCodeMetris4.png)
 
-<a href="http://imgur.com/a/sAXKu">The class diagram for the view/controller is here</a> 
+
 #Conclusions![](https://drive.google.com/open?id=0B9BD8Als8P6NWkIyUTZ4UTM5Y2M)
