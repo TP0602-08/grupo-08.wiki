@@ -45,20 +45,39 @@ We are implements four games : Sudoku,Kakuro,NoriNori,InshinoHena and GogikenNan
 Here are some examples of how each one is played:
 
 Sudoku example
-![SudokuInitialBoardExamples](https://en.wikipedia.org/wiki/Sudoku#/media/File:Sudoku-by-L2G-20050714_solution.svg)
-
+![SudokuInitialBoardExamples](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/SudokuExample.gif)
 Initial board
 
-![SudokuResolvedExamples](https://en.wikipedia.org/wiki/Sudoku#/media/File:Sudoku-by-L2G-20050714_solution.svg)
+![SudokuResolvedExamples](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/SudokuExampleResolve.gif)
 Resolved Sudoku
+
+##Rules:
+
+Kakuro Example
+![KakuroInitialBoardExamples]()
+Initial board
+
+InshiNoHeya Example
+![InshiNoHeyaExampleResolved](https://github.com/TP0602-08/grupo-08/blob/development/src/Image/InshiNoHeyaExample.png)
+##Rules:
+
+NoriNori Example
+![NoriNoriExample](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/NoriNOri.png)
+
+##Rules:
+
+GogikenNaname Example
 
 Initial Boards in our games:
 Sudoku
 ![SudokuInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/intialsudoku.png)
+
 Kakuro
 ![KakuroInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/kakuroInitialBoard.png)
+
 InshiNoHeya
 ![InshiNoHeya initialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/Inshinoheya.png)
+
 Norinori
 ![NorinoriInitialBoard](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/norinoriInitialBoard.png)
 
