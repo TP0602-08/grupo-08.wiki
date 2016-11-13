@@ -57,6 +57,11 @@ Initial board
 Resolved Sudoku
 
 ##Rules:
+The goal of Sudoku is to fill in all empty boxes with numbers from 1 to 9 (only one number in each box) according to these instructions:
+A number can only appear once in each row:
+A number can only appear once in each column:
+A number can only appear once in each region:
+It can be summarized in that a number can only appear once in each row, column and region.
 
 Kakuro Example
 
@@ -74,6 +79,7 @@ InshiNoHeya Example
 ![InshiNoHeyaExampleResolved](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/InshiNoHeyaExample.png)
 
 ##Rules:
+Kakuro puzzles resemble crosswords which use numbers instead of words. The aim of the game is to fill all the blank squares in the grid with only the numbers 1-9 so that the numbers you enter add up to the corresponding clues. When the grid is filled, the puzzle is complete.
 
 NoriNori Example
 
@@ -149,4 +155,11 @@ Project metrics
 ![FileTypeMetrics](https://github.com/TP0602-08/grupo-08/blob/development/src/Images/LineCodeMetris4.png)
 
 
-#Conclusions![](https://drive.google.com/open?id=0B9BD8Als8P6NWkIyUTZ4UTM5Y2M)
+#Conclusions
+
+Initially we propose the solution with Visitor patron using a double dispatch to obtain the values ​​of the cell and send it to the different implemented rules. We also use the factory patron to create different rules.
+As the requirements grow and when we add new games we observe that our models are quite extensible since we do not have to make big changes in the structure to be able to implement the new games.
+We also see some favorable metrics, in terms of code lines and tests, which tells us that our code is well developed.
+As an anecdotal data we can comment that the metrics of complexity and dependencies are not only encouraging, as the model grows dependencies over some classes and / or interfaces.
+We believe that by modularizing the serialization of objects into several specific classes, it helps us to meet the criteria of segregation of interfaces and single responsibility.
+The implementation of the model was very laborious since things that were estimated of rapid realization always take longer than expected.
